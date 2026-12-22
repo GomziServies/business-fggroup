@@ -21,7 +21,7 @@ function Footer() {
                     <p>2-Gomzi, Abhushan, Near Alkapuri Char Rasta, Katargam, Surat-395004</p>
                   </div>
                   <div className="address mt-2">
-                    <p>+91 63540 51487</p>
+                    <p>+91 88668 42520</p>
                   </div>
                   <div className="address mt-2">
                     <p>gomziconsultingservices@gmail.com</p>
